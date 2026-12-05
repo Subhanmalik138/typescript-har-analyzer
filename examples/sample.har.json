@@ -1,0 +1,210 @@
+{
+  "log": {
+    "version": "1.2",
+    "creator": {
+      "name": "WebInspector",
+      "version": "1.0"
+    },
+    "pages": [
+      {
+        "startedDateTime": "2026-12-05T10:00:00.000Z",
+        "id": "page_1",
+        "title": "https://example.com/"
+      }
+    ],
+    "entries": [
+      {
+        "startedDateTime": "2026-12-05T10:00:00.000Z",
+        "time": 320,
+        "request": {
+          "method": "GET",
+          "url": "https://example.com/",
+          "httpVersion": "HTTP/1.1",
+          "headersSize": 200,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headersSize": 300,
+          "bodySize": 5200,
+          "content": {
+            "size": 5200,
+            "mimeType": "text/html; charset=utf-8"
+          }
+        },
+        "timings": {
+          "blocked": 2,
+          "dns": 12,
+          "connect": 30,
+          "send": 1,
+          "wait": 232,
+          "receive": 25,
+          "ssl": 18
+        },
+        "url": "https://example.com/"
+      },
+      {
+        "startedDateTime": "2026-12-05T10:00:00.000Z",
+        "time": 80,
+        "request": {
+          "method": "GET",
+          "url": "https://example.com/style.css",
+          "httpVersion": "HTTP/1.1",
+          "headersSize": 200,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headersSize": 180,
+          "bodySize": 2400,
+          "content": {
+            "size": 2400,
+            "mimeType": "text/css"
+          }
+        },
+        "timings": {
+          "blocked": 1,
+          "dns": 0,
+          "connect": 0,
+          "send": 1,
+          "wait": 70,
+          "receive": 8,
+          "ssl": 0
+        },
+        "url": "https://example.com/style.css"
+      },
+      {
+        "startedDateTime": "2026-12-05T10:00:00.000Z",
+        "time": 540,
+        "request": {
+          "method": "GET",
+          "url": "https://cdn.example.net/app.js",
+          "httpVersion": "HTTP/1.1",
+          "headersSize": 200,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/2",
+          "headersSize": 220,
+          "bodySize": 48000,
+          "content": {
+            "size": 48000,
+            "mimeType": "application/javascript"
+          }
+        },
+        "timings": {
+          "blocked": 3,
+          "dns": 20,
+          "connect": 40,
+          "send": 2,
+          "wait": 405,
+          "receive": 45,
+          "ssl": 25
+        },
+        "url": "https://cdn.example.net/app.js"
+      },
+      {
+        "startedDateTime": "2026-12-05T10:00:00.000Z",
+        "time": 210,
+        "request": {
+          "method": "GET",
+          "url": "https://cdn.example.net/logo.png",
+          "httpVersion": "HTTP/1.1",
+          "headersSize": 200,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/2",
+          "headersSize": 190,
+          "bodySize": 15200,
+          "content": {
+            "size": 15200,
+            "mimeType": "image/png"
+          }
+        },
+        "timings": {
+          "blocked": 1,
+          "dns": 0,
+          "connect": 0,
+          "send": 1,
+          "wait": 180,
+          "receive": 28,
+          "ssl": 0
+        },
+        "url": "https://cdn.example.net/logo.png"
+      },
+      {
+        "startedDateTime": "2026-12-05T10:00:00.000Z",
+        "time": 45,
+        "request": {
+          "method": "GET",
+          "url": "https://example.com/missing.png",
+          "httpVersion": "HTTP/1.1",
+          "headersSize": 200,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 404,
+          "statusText": "Not Found",
+          "httpVersion": "HTTP/1.1",
+          "headersSize": 160,
+          "bodySize": 180,
+          "content": {
+            "size": 180,
+            "mimeType": "text/html"
+          }
+        },
+        "timings": {
+          "blocked": 1,
+          "dns": 0,
+          "connect": 0,
+          "send": 1,
+          "wait": 40,
+          "receive": 3,
+          "ssl": 0
+        },
+        "url": "https://example.com/missing.png"
+      },
+      {
+        "startedDateTime": "2026-12-05T10:00:00.000Z",
+        "time": 1200,
+        "request": {
+          "method": "POST",
+          "url": "https://api.example.org/v1/users",
+          "httpVersion": "HTTP/1.1",
+          "headersSize": 260,
+          "bodySize": 48
+        },
+        "response": {
+          "status": 500,
+          "statusText": "Internal Server Error",
+          "httpVersion": "HTTP/1.1",
+          "headersSize": 210,
+          "bodySize": 320,
+          "content": {
+            "size": 320,
+            "mimeType": "application/json"
+          }
+        },
+        "timings": {
+          "blocked": 2,
+          "dns": 15,
+          "connect": 35,
+          "send": 2,
+          "wait": 1080,
+          "receive": 46,
+          "ssl": 20
+        },
+        "url": "https://api.example.org/v1/users"
+      }
+    ]
+  }
+}
